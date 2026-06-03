@@ -1,0 +1,13 @@
+{
+  "model": "GradientBoostingClassifier",
+  "validation_accuracy": 0.8212290502793296,
+  "training_rows": 891,
+  "features": 71,
+  "params": {
+    "n_estimators": 150,
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "subsample": 1.0,
+    "random_state": 42
+  }
+}
